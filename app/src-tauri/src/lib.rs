@@ -21,6 +21,7 @@ const SITE_URL: &str = "https://ecoestadistica.alderojasturrent.workers.dev/";
 const SITE_HOST: &str = "ecoestadistica.alderojasturrent.workers.dev";
 #[cfg(desktop)]
 const REPO_URL: &str = "https://github.com/AldeCraft/EcoEstadistica-website";
+const DLOAD_URL: &str = "https://ecoestadistica.alderojasturrent.workers.dev/downloadapp.html";
 const TITLE: &str = "EcoEstadística";
 /// Escala inicial en Android (1.0 = tamaño normal). Más bajo = la página se ve más pequeña.
 /// Con dos dedos se puede acercar o alejar a partir de este valor.
@@ -345,6 +346,8 @@ fn build_menu(app: &AppHandle) -> tauri::Result<tauri::menu::Menu<tauri::Wry>> {
         .build()?;
     let ayuda = SubmenuBuilder::new(app, "Ayuda")
         .item(&item("repo", "Repositorio en GitHub", None)?)
+		.item(&item("dload", "Descargar EcoEstadística", None)?)
+		.separator()
         .item(&item("privacy", "Aviso de Privacidad", None)?)
         .item(&item("env", "Gestión ambiental", None)?)
         .item(&item("doc", "Documentación", None)?)
@@ -495,6 +498,7 @@ pub fn run() {
             "zoom_in" => change_zoom(app, Some(0.1)),
             "zoom_out" => change_zoom(app, Some(-0.1)),
             "repo" => open_external(app, REPO_URL),
+			"dload" => open_external(app, DLOAD_URL),
             "privacy" => go(app, None, "aviso-de-privacidad.html"),
             "env" => go(app, None, "gestion-ambiental.html"),
             "doc" => open_pdf(app, "EcoEstadística_documento.pdf"),

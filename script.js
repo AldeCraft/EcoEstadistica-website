@@ -84,6 +84,7 @@ const translations = {
 	"nav.documentacion": "Documentación",
 	"nav.presentacion": "Presentación",
 	"auth.message": "Al darle click a Continuar, aceptas que leíste los Aviso de Privacidad.",
+	"nav.downloadapp": "Descargar Aplicación",
 	/* ===== Aviso de privacidad ===== */
 	"priv.back": "← Volver a EcoEstadística",
 	"priv.title": "Aviso de privacidad integral",
@@ -215,6 +216,7 @@ const translations = {
 	"nav.documentacion": "Documentation (Spanish)",
 	"nav.presentacion": "Presentation (Spanish)",
 	"auth.message": "By clicking Continue, you agree that you have read the Privacy Policy.",
+	"nav.downloadapp": "Download The App",
 	/* ===== Aviso de privacidad ===== */
 	"priv.back": "← Back to EcoStatistics",
 	"priv.title": "Comprehensive Privacy Notice",

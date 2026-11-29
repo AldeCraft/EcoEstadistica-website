@@ -8,7 +8,7 @@
 
   const TR = {
     es: {
-      brand: 'EcoEstadística', 'nav.home': 'Inicio', 'nav.env': 'Gestión ambiental', logout: 'Salir', login: 'Iniciar sesión',
+      brand: 'EcoEstadística', 'nav.home': 'Inicio', 'nav.env': 'Gestión ambiental', logout: 'Salir', login: 'Iniciar sesión', 'app-eco': 'Aplicación de ♻️ EcoEstadística', 'aval-for': 'Disponible para diferentes plataformas.', 'downloadfor': 'DESCARGAR PARA:', 'instalador': 'Instalador', 'view-repo': 'Ver Repositorio', 'codigofuente': 'Código Fuente:',
       'gate.title': 'Área exclusiva para usuarios registrados', 'gate.text': 'Inicia sesión para ver, filtrar y descargar los registros guardados en tu cuenta.',
       'gate.signup': '¿No tienes cuenta? Créala desde la página principal.', email: 'Correo', password: 'Contraseña',
       title: 'Mi cuenta', 'ind.title': 'Mis indicadores ambientales', 'trend.title': 'Evolución mensual (kg)',
@@ -33,7 +33,7 @@
       rep: 'EcoEstadística — Informe de registros', gen: 'Generado', period: 'Periodo', all: 'todos',
     },
     en: {
-      brand: 'EcoStatistics', 'nav.home': 'Home', 'nav.env': 'Environmental management', logout: 'Log out', login: 'Log in',
+      brand: 'EcoStatistics', 'nav.home': 'Home', 'nav.env': 'Environmental management', logout: 'Log out', login: 'Log in',  'app-eco': 'Aplication from ♻️ EcoStatistics', 'aval-for': 'Available for different platforms.', 'downloadfor': 'DOWNLOAD FOR:', 'instalador': 'Installer', 'view-repo': 'View Repository', 'codigofuente': 'Source Code:',
       'gate.title': 'Area for registered users only', 'gate.text': 'Log in to view, filter and download the records saved in your account.',
       'gate.signup': "Don't have an account? Create one from the home page.", email: 'Email', password: 'Password',
       title: 'My account', 'ind.title': 'My environmental indicators', 'trend.title': 'Monthly trend (kg)',
