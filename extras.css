@@ -35,3 +35,20 @@
 .log-table th,.log-table td{padding:.6rem .8rem;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
 .log-table th:first-child,.log-table td:first-child{text-align:left}
 .log-table th:last-child,.log-table td:last-child{text-align:center}
+
+/* ===== Banner de institución (lo único que cambia entre ramas es el <div> en index.html) ===== */
+.institution-banner{max-width:1150px;margin:6px auto 0;padding:0 24px;position:relative;z-index:2}
+.institution-inner{display:flex;align-items:center;gap:22px;padding:20px 26px;border-radius:22px;color:var(--inst-fg,#fff);
+  background:linear-gradient(135deg,var(--inst-1,#1b396a),var(--inst-2,#2a5298));
+  border:1px solid rgba(255,255,255,.22);box-shadow:0 14px 40px rgba(0,0,0,.18),inset 0 0 0 1px rgba(255,255,255,.04);
+  border-left:6px solid var(--inst-accent,#f2b705);transition:background .4s ease}
+body.dark-mode .institution-inner{background:linear-gradient(135deg,var(--inst-dark-1,#0d1b33),var(--inst-dark-2,#16294d));border-color:rgba(255,255,255,.12)}
+.institution-logo{flex:0 0 auto;display:grid;place-items:center;width:96px;height:96px;border-radius:18px;background:#fff;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.institution-logo img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.institution-logo b{font-size:1.05rem;letter-spacing:.02em;color:var(--inst-1,#1b396a)}
+.institution-logo:has(img) b{display:none}
+.institution-info{min-width:0}
+.institution-kicker{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--inst-accent,#f2b705);margin:0 0 4px}
+.institution-name{font-size:clamp(1.15rem,2.6vw,1.65rem);line-height:1.15;margin:0 0 6px;color:inherit}
+.institution-meta{margin:0;font-size:.92rem;opacity:.88}
+@media(max-width:640px){.institution-banner{padding:0 16px}.institution-inner{flex-direction:column;text-align:center;padding:18px;border-left-width:1px;border-top:6px solid var(--inst-accent,#f2b705)}.institution-logo{width:84px;height:84px}}
